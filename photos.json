@@ -1,0 +1,62 @@
+[
+    {
+        "file":  "snow-removal-crew-minsk.jpg",
+        "subject":  "Уборка снега во дворе",
+        "alt":  "Фронтальный погрузчик и двое рабочих в оранжевых жилетах убирают снег на парковке перед зданием",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Minsk_snow_cleaning.jpg",
+        "author":  "Homoatrox",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "roof-snow-removal-worker.jpg",
+        "subject":  "Снятие снега с крыши из подъёмной люльки",
+        "alt":  "Рабочий в люльке подъёмника снимает снег с крыши кирпичного здания",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Snow_removal_from_a_roof_in_Tartu_by_hand_(November_2016).jpg",
+        "author":  "Sillerkiil",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "roof-snow-removal-house.jpg",
+        "subject":  "Очистка крыши дома от снега",
+        "alt":  "Человек с лопатой сбрасывает снег с крыши дома, рядом приставлена лестница",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Shoveling_snow_off_roof_VT_Rte_114_East_Haven_VT_January_2019.jpg",
+        "author":  "Artaxerxes",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "roof-snow-removal-crane.jpg",
+        "subject":  "Очистка кровли высотного здания",
+        "alt":  "Жёлтая подъёмная люлька у фасада здания, с крыши вниз падают снег и лёд",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Snow_removal_from_roof_Jyväskylä_closeup.jpg",
+        "author":  "Antti Leppänen",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "roof-snow-removal-lift.jpg",
+        "subject":  "Снятие снега с крыши исторического здания",
+        "alt":  "Оранжевая подъёмная люлька у крыши исторического здания, снег сбрасывают вниз",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Snow_removal_from_a_roof_in_Tartu,_Estonia_(February_2016).jpg",
+        "author":  "Sillerkiil",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "roof-snow-removal-building.jpg",
+        "subject":  "Бригада рабочих на крыше",
+        "alt":  "Несколько рабочих сбрасывают снег с крыши пятиэтажного дома",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Cleaning_snow_from_roof_of_the_house_Prospekt_Lenina_in_Tomsk.JPG",
+        "author":  "Bogdanov-62",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    }
+]
